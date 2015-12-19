@@ -31,3 +31,14 @@
 ##21
 
 ##22
+
+
+<syntaxhighlight lang="php"line>
+
+<?php
+
+   echo "Hello, World!";
+
+?>
+
+</syntaxhighlight>
